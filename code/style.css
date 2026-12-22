@@ -1,0 +1,75 @@
+@font-face{font-family:Title;src:url("@fraunces@") format("woff2");font-weight:100 900}
+@font-face{font-family:Title;src:url("@fraunces-italic@") format("woff2");font-style:italic;font-weight:100 900}
+:root{
+ --ink:#183d2c;--muted:#546554;--primary:#24583f;--accent:#ab3d25;--secondary:#8ba992;
+ --light:#eaede0;--rule:#c5c9b4;--edge:#dadbca;--paper:#fffef6;
+ --shadow:0 2px 3px #493c2413,0 8px 15px -10px #372a1745;
+ --space:18px;--border:10px;--ph:245px;
+ --weight:570;--brand:660 29px Title,serif;
+ --bg:radial-gradient(#6c5f3712 .7px,transparent .9px) 0 0/5px 5px,#f6f4e7;
+}
+.mark{border-radius:50% 50% 49% 54%;background:#bd462e;transform:rotate(-12deg);height:29px;flex-basis:32px;margin-top:4px;box-shadow:inset -5px -3px #8c2c1b47}
+.mark:after{content:"";position:absolute;left:4px;top:-7px;width:26px;height:18px;background:var(--primary);clip-path:polygon(45% 40%,51% 0%,61% 0,56% 40%,94% 21%,70% 49%,100% 70%,64% 62%,48% 100%,40% 63%,0% 85%,25% 51%,3% 28%)}
+.mark:before{content:"";position:absolute;left:5px;top:8px;width:5px;height:9px;border-left:3px solid #f6b37d;border-radius:50%;transform:rotate(35deg)}
+.folio{position:relative;display:flex;justify-content:space-between;align-items:center;min-height:200px;padding:15px 0 22px;border-bottom:1px solid #95a28d;margin-top:-10px;gap:10px}
+.folio .copy{z-index:1;width:60%}
+.folio .mono{display:flex;gap:12px;align-items:center;letter-spacing:.13em;color:#925337}
+.folio .mono:before{content:"";display:inline-block;background:var(--accent);width:30px;height:1.5px}
+.stApp .folio h1{margin:10px 0 12px;font-size:clamp(40px,4.7vw,65px);font-weight:520}
+.folio em{font-weight:490;color:var(--accent)}
+.stApp .folio p{max-width:540px;font-size:16px}
+.plate{width:41%;max-width:465px;position:relative;align-self:center}
+.plate img{width:100%;display:block;transform:rotate(-3deg)}
+.plate span{position:absolute;bottom:1%;right:10%;font:500 18px Pen,cursive;transform:rotate(-5deg)}
+.st-key-specimen,.st-key-output,.st-key-reading{border-radius:4px}
+.st-key-specimen{background:linear-gradient(90deg,#fff9e5 0,#fffdf3 5%,#fffdf3 94%,#f6f2e2)}
+.st-key-specimen::before{content:"";width:94px;height:23px;position:absolute;top:-10px;left:calc(50% - 47px);z-index:2;transform:rotate(-4deg);background:repeating-linear-gradient(92deg,#b7a97d15 0 1px,transparent 1px 3px),#e4d9acc9;clip-path:polygon(0 0,100% 0,98% 16%,100% 27%,97% 41%,100% 54%,97% 68%,99% 88%,98% 100%,1% 100%,3% 78%,1% 65%,3% 48%,0% 35%,2% 18%)}
+.st-key-output{border-left:5px double #c5ceb5;padding-inline:clamp(21px,2.65vw,37px);background:linear-gradient(90deg,#e4e1d366,transparent 16px),#fffffa}
+.mount{background:repeating-linear-gradient(0deg,transparent 0 20px,#a4b79529 20px 21px),repeating-linear-gradient(90deg,transparent 0 20px,#a4b79529 20px 21px),#f2f3e8;padding:8px}
+.mount img{box-shadow:0 3px 6px #1a382635;transform:rotate(-1deg);border:5px solid #fff}
+.scribble{margin:0 auto;max-width:350px}
+.outcome{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:6px 0 4px;border-block:1px solid var(--rule);padding:17px 0 16px}
+.stApp .outcome h2{font-weight:540;font-size:clamp(25px,2.25vw,34px);margin:6px 0}
+.outcome .mono{color:var(--accent)}
+.score{display:grid;place-content:center;flex:0 0 90px;height:90px;border-radius:50%;background:radial-gradient(closest-side,#fffef5 85%,transparent 86%),conic-gradient(var(--primary) var(--amount),#e7eadf 0);font:600 19px Title,serif;letter-spacing:-.03em}
+.status{font-size:13.5px;line-height:1.4;color:var(--muted)}
+.diff{color:#953814}
+.stApp .modelmemo{margin-top:1px;font-size:14px}
+.modechip{color:var(--muted);font-weight:450;font-size:13px}
+.stApp .print{border-radius:3px;box-shadow:none}
+.frame span{background:var(--ink);color:white}
+.resultshead{display:flex;align-items:center;gap:15px;margin-top:10px}
+.resultshead:after{content:"";flex:1;height:1px;background:var(--rule)}
+.section>span{color:var(--accent)}
+.note{background:#eef0df;border-left:3px solid #81926f;padding:14px 17px;font-size:14px;line-height:1.55}
+.modeltext{font-size:15px;line-height:1.6}
+.st-key-reading .mini{font:600 16px DM,sans-serif}
+@media(min-width:761px) and (max-width:990px){:root{--ph:214px}.stApp .folio h1{font-size:39px}.stApp .folio p{font-size:14px}.plate span{display:none}.score{height:70px;flex-basis:70px;font-size:15px}.st-key-output{padding-inline:17px}.stApp .outcome h2{font-size:24px}}
+@media(max-width:760px){
+.folio{padding:11px 0 15px;min-height:0;margin-top:0}
+.folio .copy{width:100%}
+.folio .mono{font-size:10px;letter-spacing:.04em}
+.stApp .folio h1{max-width:65%;font-size:clamp(32px,7vw,40px)}
+.plate{position:absolute;width:47%;right:-2%;top:20%;transform:rotate(-8deg)}
+.plate span{display:none}
+.stApp .folio p{font-size:14px;max-width:100%}
+.score{font-size:15px;flex-basis:70px;height:70px}
+.st-key-output{padding-inline:16px}
+.stApp .outcome h2{font-size:23px}
+}
+.score{font-size:17px}.outcome h2{text-wrap:balance}
+@media(max-width:850px){.score{font-size:14px}}
+/* Sisakan ruang bagi judul dan ilustrasi di ponsel lanskap. */
+@media(max-width:760px){
+  .plate{width:43%;max-width:178px;right:0;top:26px}
+  .stApp .folio h1{max-width:56%;min-height:2.16em;display:block}
+  .stApp .folio h1 em{display:block}
+}
+@media(max-width:380px){
+  .stApp .folio h1{font-size:clamp(24px,7.75vw,29px);max-width:60%}
+  .plate{width:39%}
+  .st-key-output .slip span{display:none}
+  .st-key-output .outcome{flex-wrap:wrap}
+  .st-key-output .outcome>div:first-child{flex:1 1 140px}
+  .st-key-output [data-variant=segmented_control] p{font-size:12px}
+}

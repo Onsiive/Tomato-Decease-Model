@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mkdir -p ../results/training
+jupyter nbconvert \
+  --execute Machine_learning_Final_Pro.ipynb \
+  --to html \
+  --output-dir ../results/training \
+  --ExecutePreprocessor.timeout=-1

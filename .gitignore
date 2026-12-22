@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+code/.streamlit/secrets.toml
+results/*.csv
+results/training/
+data/dataset/

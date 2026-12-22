@@ -1,0 +1,6 @@
+metadata_version: 1
+name: TomatLab Machine Learning
+description: Klasifikasi penyakit daun tomat dan pencarian citra serupa dengan MobileNetV2.
+authors:
+  - name: Dino Ibnu Zein
+  - name: Marcellio Maulana Cholik

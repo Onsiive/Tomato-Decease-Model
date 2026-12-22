@@ -1,0 +1,151 @@
+image_id,class_name,prediction,confidence,top_1,top_2,top_3,top_4,top_5
+0,Bacterial Spot,Spider Mites Two-spotted Spider Mite,0.39195815,9,39,757,24,85
+31,Bacterial Spot,Septoria Leaf Spot,0.3229471,851,832,868,922,763
+38,Bacterial Spot,Bacterial Spot,0.7657783,88,733,1,707,4
+42,Bacterial Spot,Bacterial Spot,0.59560686,53,25,52,843,49
+43,Bacterial Spot,Bacterial Spot,0.7407102,82,53,28,49,708
+44,Bacterial Spot,Bacterial Spot,0.61943215,7,28,13,24,82
+54,Bacterial Spot,Bacterial Spot,0.6000202,49,595,782,81,109
+56,Bacterial Spot,Bacterial Spot,0.31637815,268,873,49,717,888
+58,Bacterial Spot,Bacterial Spot,0.46659884,28,30,18,892,89
+62,Bacterial Spot,Bacterial Spot,0.79117674,49,506,965,536,888
+68,Bacterial Spot,Bacterial Spot,0.22964403,585,341,733,10,789
+70,Bacterial Spot,Bacterial Spot,0.53337246,92,11,39,94,733
+78,Bacterial Spot,Bacterial Spot,0.33550766,13,39,52,24,10
+84,Bacterial Spot,Bacterial Spot,0.6452018,888,49,388,637,181
+97,Bacterial Spot,Bacterial Spot,0.8977627,72,49,25,24,93
+98,Bacterial Spot,Bacterial Spot,0.7456014,25,82,95,53,40
+100,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.44092196,712,170,718,150,181
+117,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.8608827,172,199,144,731,159
+119,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.38864622,712,791,719,551,150
+131,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.92640334,106,199,121,148,192
+136,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.32114986,260,768,198,164,527
+153,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.61018276,388,107,110,181,143
+154,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.9418818,125,313,199,161,374
+155,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.7335421,149,101,192,159,315
+156,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.45947185,164,260,794,523,187
+165,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.6583098,172,149,700,121,777
+171,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.9260327,149,192,199,121,172
+173,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.44755694,699,739,128,385,190
+174,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.8364878,189,105,181,114,150
+178,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.66637397,130,781,170,309,300
+188,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.69610834,159,782,794,144,172
+197,Spider Mites Two-spotted Spider Mite,Spider Mites Two-spotted Spider Mite,0.6778707,134,388,385,24,128
+201,Early Blight,Early Blight,0.64712125,241,279,264,88,284
+202,Early Blight,Early Blight,0.64895433,229,271,481,939,980
+211,Early Blight,Early Blight,0.47114074,210,224,277,704,558
+219,Early Blight,Tomato Yellow Leaf Curl Virus,0.24103229,966,523,164,655,582
+220,Early Blight,Early Blight,0.72989005,481,274,473,423,435
+227,Early Blight,Septoria Leaf Spot,0.52481174,856,214,315,347,366
+230,Early Blight,Early Blight,0.43845522,71,61,90,237,574
+243,Early Blight,Early Blight,0.41623262,723,860,427,203,460
+252,Early Blight,Early Blight,0.5626065,250,266,860,976,783
+269,Early Blight,Early Blight,0.7669976,241,647,986,279,223
+273,Early Blight,Early Blight,0.6688922,647,223,77,79,87
+288,Early Blight,Early Blight,0.64608425,965,474,285,286,18
+289,Early Blight,Early Blight,0.5604426,225,285,280,888,655
+292,Early Blight,Early Blight,0.41239786,512,903,529,977,521
+298,Early Blight,Early Blight,0.53700346,941,833,816,873,247
+299,Early Blight,Early Blight,0.36258548,738,746,224,280,595
+303,Healthy,Healthy,0.80873394,362,378,367,373,350
+317,Healthy,Healthy,0.8966302,338,385,300,366,370
+318,Healthy,Healthy,0.8948995,161,388,355,122,385
+325,Healthy,Healthy,0.79935783,397,329,189,181,382
+328,Healthy,Healthy,0.717372,375,373,372,305,348
+330,Healthy,Healthy,0.8772307,315,379,337,347,326
+353,Healthy,Healthy,0.66775304,161,388,110,956,385
+354,Healthy,Healthy,0.64973617,327,751,335,381,793
+356,Healthy,Healthy,0.6655826,326,388,337,121,355
+361,Healthy,Healthy,0.6579118,368,388,309,170,385
+363,Healthy,Healthy,0.45207617,348,375,367,373,341
+364,Healthy,Healthy,0.9570199,360,347,315,366,381
+376,Healthy,Healthy,0.6992229,380,366,385,393,110
+386,Healthy,Healthy,0.49414915,301,322,394,331,344
+392,Healthy,Healthy,0.5646729,350,548,351,307,331
+401,Late Blight,Septoria Leaf Spot,0.20018156,706,595,256,411,164
+415,Late Blight,Late Blight,0.92241347,438,474,978,461,212
+417,Late Blight,Late Blight,0.5440476,980,427,916,476,947
+419,Late Blight,Early Blight,0.40307736,151,239,768,460,763
+441,Late Blight,Late Blight,0.8823486,428,442,480,453,409
+452,Late Blight,Late Blight,0.6440151,917,468,422,490,782
+454,Late Blight,Late Blight,0.9743368,457,484,492,407,431
+455,Late Blight,Late Blight,0.83350086,413,811,89,682,412
+459,Late Blight,Late Blight,0.9800136,457,407,413,492,83
+469,Late Blight,Early Blight,0.59600705,907,710,225,986,962
+471,Late Blight,Late Blight,0.6683509,422,490,405,891,425
+477,Late Blight,Late Blight,0.6498318,462,437,127,254,457
+487,Late Blight,Early Blight,0.357664,997,953,580,742,592
+495,Late Blight,Early Blight,0.6331417,889,436,903,411,65
+504,Tomato Mosaic Virus,Tomato Mosaic Virus,0.39020836,500,782,892,574,655
+511,Tomato Mosaic Virus,Tomato Mosaic Virus,0.46348923,545,592,523,712,558
+515,Tomato Mosaic Virus,Tomato Mosaic Virus,0.7443231,520,580,763,858,893
+517,Tomato Mosaic Virus,Tomato Mosaic Virus,0.93481094,506,583,568,550,505
+530,Tomato Mosaic Virus,Tomato Mosaic Virus,0.88310003,598,510,521,567,594
+532,Tomato Mosaic Virus,Tomato Mosaic Virus,0.7314788,577,556,572,538,107
+533,Tomato Mosaic Virus,Tomato Mosaic Virus,0.93101233,577,541,503,512,583
+544,Tomato Mosaic Virus,Tomato Mosaic Virus,0.9191219,529,539,507,587,508
+562,Tomato Mosaic Virus,Leaf Mold,0.35842776,224,956,184,246,523
+564,Tomato Mosaic Virus,Tomato Mosaic Virus,0.78376335,598,567,583,506,534
+566,Tomato Mosaic Virus,Tomato Mosaic Virus,0.9197065,539,576,579,547,280
+581,Tomato Mosaic Virus,Tomato Mosaic Virus,0.65659183,593,151,563,592,513
+584,Tomato Mosaic Virus,Tomato Mosaic Virus,0.7905149,523,574,580,551,888
+586,Tomato Mosaic Virus,Tomato Mosaic Virus,0.91113764,568,538,556,572,505
+602,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.7861686,644,657,645,690,651
+603,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.98424613,641,630,694,622,654
+609,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.8287571,685,683,641,612,668
+617,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.28888333,85,956,176,28,651
+619,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.46903357,631,668,753,647,731
+620,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.5571689,661,170,665,613,687
+623,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.9433879,684,642,614,677,665
+636,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.995774,678,688,663,651,690
+659,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.8341671,673,688,631,652,685
+671,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.99587256,690,667,633,651,698
+695,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.66955006,673,631,642,688,956
+697,Tomato Yellow Leaf Curl Virus,Tomato Yellow Leaf Curl Virus,0.35428146,146,704,721,707,4
+714,Target Spot,Bacterial Spot,0.24404888,595,120,13,146,257
+724,Target Spot,Healthy,0.34521568,763,315,712,768,791
+725,Target Spot,Target Spot,0.29664597,162,761,718,763,765
+729,Target Spot,Target Spot,0.34669957,177,783,748,765,527
+730,Target Spot,Early Blight,0.20720299,755,585,712,545,341
+732,Target Spot,Bacterial Spot,0.547053,72,40,49,863,782
+734,Target Spot,Target Spot,0.28172782,761,391,545,721,225
+750,Target Spot,Early Blight,0.44932893,747,704,791,196,518
+754,Target Spot,Spider Mites Two-spotted Spider Mite,0.71713734,385,161,134,209,374
+758,Target Spot,Target Spot,0.7047237,742,793,768,580,723
+770,Target Spot,Target Spot,0.26970357,187,118,765,164,738
+771,Target Spot,Target Spot,0.28788683,10,707,797,545,720
+772,Target Spot,Early Blight,0.4616964,176,92,722,787,81
+775,Target Spot,Target Spot,0.4191661,721,752,707,720,755
+778,Target Spot,Early Blight,0.26713392,745,736,580,551,225
+786,Target Spot,Early Blight,0.2815005,798,329,788,337,366
+800,Septoria Leaf Spot,Late Blight,0.55125326,411,909,548,510,521
+802,Septoria Leaf Spot,Septoria Leaf Spot,0.38206735,120,164,200,773,765
+810,Septoria Leaf Spot,Septoria Leaf Spot,0.40509686,27,67,816,48,869
+812,Septoria Leaf Spot,Bacterial Spot,0.41496643,796,689,76,843,59
+817,Septoria Leaf Spot,Septoria Leaf Spot,0.42992312,538,576,592,580,27
+820,Septoria Leaf Spot,Bacterial Spot,0.8608662,82,25,843,93,45
+835,Septoria Leaf Spot,Septoria Leaf Spot,0.7587967,859,280,855,579,861
+837,Septoria Leaf Spot,Leaf Mold,0.31292963,973,931,855,527,976
+842,Septoria Leaf Spot,Bacterial Spot,0.32742983,755,224,10,341,13
+846,Septoria Leaf Spot,Leaf Mold,0.35421103,945,854,925,521,749
+850,Septoria Leaf Spot,Leaf Mold,0.40068552,988,893,548,925,863
+853,Septoria Leaf Spot,Early Blight,0.40528664,250,795,716,704,785
+862,Septoria Leaf Spot,Septoria Leaf Spot,0.6438266,861,898,783,892,822
+866,Septoria Leaf Spot,Septoria Leaf Spot,0.652072,844,27,829,884,871
+874,Septoria Leaf Spot,Septoria Leaf Spot,0.74381065,871,816,840,859,93
+895,Septoria Leaf Spot,Septoria Leaf Spot,0.6628037,840,876,891,35,819
+902,Leaf Mold,Bacterial Spot,0.28833368,24,95,5,162,177
+923,Leaf Mold,Spider Mites Two-spotted Spider Mite,0.34048375,24,85,796,140,151
+930,Leaf Mold,Leaf Mold,0.29350153,558,928,712,583,4
+932,Leaf Mold,Leaf Mold,0.83686936,910,903,161,956,116
+934,Leaf Mold,Leaf Mold,0.6777773,434,977,599,955,578
+938,Leaf Mold,Leaf Mold,0.7935453,960,539,996,479,964
+942,Leaf Mold,Bacterial Spot,0.36286962,49,103,40,731,53
+949,Leaf Mold,Leaf Mold,0.76182675,980,916,939,998,509
+952,Leaf Mold,Leaf Mold,0.6720614,986,928,962,280,233
+963,Leaf Mold,Leaf Mold,0.7573274,935,913,975,908,927
+967,Leaf Mold,Tomato Yellow Leaf Curl Virus,0.30851552,941,164,120,158,85
+974,Leaf Mold,Leaf Mold,0.83772385,999,903,971,945,925
+981,Leaf Mold,Late Blight,0.4122664,904,444,479,910,416
+989,Leaf Mold,Leaf Mold,0.93599916,971,927,512,977,960
+990,Leaf Mold,Late Blight,0.28101203,49,222,757,52,55

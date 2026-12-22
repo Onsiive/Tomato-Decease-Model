@@ -1,0 +1,100 @@
+@font-face{font-family:DM;src:url("@dm-sans@") format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Pen;src:url("@caveat@") format('woff2');font-weight:400 700;font-display:swap}
+[data-testid="stAppViewContainer"],.stApp{color:var(--ink);font-family:DM,sans-serif;background:var(--bg)}
+.stApp p,.stApp input, .stApp button p, .stApp .stHtml, .stApp [data-baseweb="select"],[data-testid="stMarkdownContainer"]{font-family:DM, sans-serif}
+.stApp [data-testid="stHeader"]{background:transparent;height:2.4rem}
+.stApp .block-container{max-width:1210px;padding:2.85rem 2.5rem 2.2rem}
+.stApp [data-testid="stMainBlockContainer"]>[data-testid="stVerticalBlock"]{gap:1.35rem}
+.stApp [data-testid="stToolbar"]{right:5px}
+.stApp [data-testid="stAppDeployButton"]{display:none}
+.brand,.slip,.photoinfo,.section,.authors,.between{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{justify-content:flex-start;gap:11px;font:var(--brand);letter-spacing:-.045em;color:var(--ink)}
+.mark{flex:0 0 34px;height:34px;display:block;position:relative}
+.st-key-mast [data-testid="stElementContainer"]:has([data-testid="stButtonGroup"]),.st-key-mast [data-testid="stButtonGroup"]{width:100%!important}.st-key-mast{border-bottom:1.5px solid var(--ink);padding-bottom:13px}
+.st-key-mast [data-testid="stButtonGroup"]>div{display:flex;width:100%;justify-content:flex-end;gap:clamp(10px,2.4vw,33px)}
+.st-key-mast [data-testid="stButtonGroup"] button{border-radius:0!important;box-shadow:none!important;background:transparent!important;border:0!important;color:var(--ink)!important;padding:5px 1px!important;position:relative}
+.st-key-mast button p{font-size:15px;font-weight:550}
+.st-key-mast button[kind="pillsActive"] p,.st-key-mast button[aria-checked="true"] p,.st-key-mast button:hover p{color:var(--accent);font-weight:760}
+.st-key-mast button[kind="pillsActive"]:after,.st-key-mast button[aria-checked="true"]:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;transform:rotate(-1deg);background:var(--accent);border-radius:80% 20% 40% 30%}
+.mono,.slip>span,.photoinfo,.section>span,.print small,.frame span,.tag,.short{font:600 11.5px/1.5 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase}
+.stApp .stHtml h1,.stApp .stHtml h2,.stApp .stHtml h3,.stApp h2,.stApp h3{color:var(--ink);padding:0;margin:0;letter-spacing:-.04em;font-family:Title,Georgia,serif;font-weight:var(--weight);line-height:1.08;overflow-wrap:anywhere}
+.stApp .stHtml h1{font-size:clamp(38px,4.6vw,68px)}
+.stApp h2,.stApp .stHtml h2{font-size:clamp(26px,2.2vw,34px)}
+.stApp h3,.stApp .stHtml h3{font-size:clamp(20px,2vw,27px)}
+.stApp .stHtml p{font-size:15px;line-height:1.5;color:var(--muted);margin:0}
+.stApp [data-testid="stCaptionContainer"] p{color:var(--muted);font-size:13.5px;line-height:1.5;margin:0}
+.stApp [data-testid="stWidgetLabel"] p{color:var(--ink);font-size:14px;font-weight:650}
+.stApp [data-baseweb="select"]>div{background:#fffef9;border:1px solid var(--rule);font-size:14px}
+.stApp [data-testid="stButtonGroup"] button p{font-weight:650}
+.stApp button[data-variant="segmented_control"]{min-height:38px}
+.stApp button[data-variant="segmented_control"] p{font-size:14px}
+.stApp button[data-variant="segmented_control"][data-selected="true"]{background:var(--primary);color:white;border-color:var(--primary)}
+.stApp .stButton button,.stApp .stDownloadButton button,.stApp details{background:var(--paper);border-color:var(--rule)}
+.stApp [data-testid="stExpander"] summary p,.stApp [data-testid="stDownloadButton"] p{font-size:14px;font-weight:600}
+.stApp [data-testid="stFileUploaderDropzone"]{padding:.7rem}
+.stApp .st-key-random button{padding:.25rem}
+.stApp .st-key-random button:hover{background:var(--light)}
+.slip b{font:var(--weight) 23px Title,Georgia,serif;letter-spacing:-.025em}
+.slip>span,.section>span,.photoinfo{color:var(--muted)}
+.section{flex-wrap:wrap}
+.section>span{font-size:11.5px;letter-spacing:.05em}
+.st-key-specimen,.st-key-output,.st-key-reading,.st-key-control,.st-key-results{position:relative}
+.st-key-specimen,.st-key-output,.st-key-reading,.st-key-control{background:var(--paper);padding:clamp(17px,2vw,27px);box-shadow:var(--shadow);border:1px solid var(--edge)}
+.st-key-reading{padding:clamp(20px,3.25vw,48px)}
+.mount{margin:8px auto 0;text-align:center;position:relative;width:100%}
+.mount img{display:block;margin:auto;max-width:100%;width:auto;height:var(--ph);object-fit:contain}
+.photoinfo{border-top:1px dashed var(--rule);padding-top:9px;font-size:11px;letter-spacing:.03em;text-transform:none}
+.photoinfo span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.photoinfo span:last-child{flex-shrink:0}
+.scribble,.hand{font-family:Pen,cursive;font-weight:650;line-height:1.04}
+.scribble{text-align:center;transform:rotate(-1.6deg);font-size:26px;line-height:1.1;color:var(--primary);padding:8px 0 4px}
+.empty{display:grid;place-content:center;background:var(--light);min-height:180px;padding:24px;border:1px dashed var(--rule);color:var(--muted);text-align:center}
+.barlist{display:grid;gap:13px}
+.barrow>div:first-child{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:525;line-height:1.25}
+.barrow b{font-variant-numeric:tabular-nums;color:var(--primary)}
+.line{background:var(--light);height:8px;margin-top:6px;border-radius:1px}
+.line i{display:block;background:var(--secondary);border-radius:inherit;height:100%}
+.barrow:first-child i{background:var(--primary)}
+.prints{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--space)}
+figure.print{margin:0;padding:var(--border);min-width:0;background:var(--paper);border:1px solid var(--edge);box-shadow:var(--shadow);position:relative}
+.frame{position:relative}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.frame span{display:inline-block;position:absolute;top:5px;left:5px;padding:1px 5px;background:var(--paper);font-size:12px;font-weight:bold;color:var(--ink)}
+.print figcaption{overflow-wrap:anywhere;color:var(--ink);font-size:14px;font-weight:700;line-height:1.25;text-align:left;padding:10px 2px 4px}
+.print small{display:block;color:var(--muted);font-size:11px;letter-spacing:0;text-transform:none;margin-top:6px}
+.statline{display:flex;flex-wrap:wrap;gap:15px 34px;padding:14px 0;border-block:1px solid var(--rule)}
+.statline b{font:var(--weight) 30px Title,serif;margin-right:7px}
+.statline span{color:var(--muted);font-size:14px}
+.citation{border-left:4px solid var(--accent);padding:0 0 0 17px}
+.citation .mono{margin-bottom:5px;color:var(--accent)}
+.authors{border-top:1px solid var(--ink);padding:20px 0 4px;align-items:flex-start;font-size:13.5px;line-height:1.75;color:var(--muted);flex-wrap:wrap}
+.authors b{color:var(--ink);font-size:15px}
+.authors>div:last-child{text-align:right}
+.stApp .st-key-specimen [data-testid="stHorizontalBlock"]{flex-wrap:nowrap!important}
+.stApp .st-key-specimen [data-testid="stColumn"]{min-width:0!important;flex-basis:auto!important}
+.stApp .st-key-specimen [data-testid="stColumn"]:first-child{width:calc(100% - 55px)!important;flex:1 1 auto!important}
+.stApp .st-key-specimen [data-testid="stColumn"]:last-child{width:46px!important;flex:0 0 46px!important}
+@media(max-width:950px){
+.stApp .block-container{padding-inline:1.35rem}
+.stApp button[data-variant="segmented_control"] p{font-size:13px}
+.print figcaption{font-size:13px}
+}
+@media(max-width:760px){
+.stApp .block-container{padding:3rem 1.06rem 2rem}
+.st-key-mast{padding-bottom:6px}
+.st-key-mast [data-testid="stButtonGroup"]>div{justify-content:space-between;gap:4px}
+.st-key-mast .brand{font-size:25px}
+.st-key-mast button p{font-size:14px}
+.stApp .st-key-mast [data-testid="stHorizontalBlock"]{gap:3px}
+.stApp [data-testid="stMainBlockContainer"]>[data-testid="stVerticalBlock"]{gap:1rem}
+.authors>div:last-child{text-align:left}
+.prints{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mount img{max-height:230px}
+.section{gap:3px 12px}
+.section>span{font-size:11px}
+.stApp .stHtml h1{font-size:36px}
+.stApp .stHtml p{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.stApp [data-testid="stCaptionContainer"]{opacity:1;color:var(--muted)}.stApp [data-testid="stCaptionContainer"] p{color:var(--muted)!important}.stApp button[data-variant="segmented_control"]:focus-visible,.stApp .st-key-mast button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.stApp [data-testid="stButtonGroup"] button[data-variant="segmented_control"][data-selected="true"] p{color:white}
